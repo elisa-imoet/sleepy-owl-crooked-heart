@@ -1,27 +1,28 @@
 # Her head tilts with the heart she just poured.
-# A tiny owl barista, apron on and one eyelid sinking, steadies
-# the pitcher with both wings over a mug far too big for her.
-# The foam heart leans at her exact angle, proud and lopsided.
-# Screened against three hundred and twenty owl ideas, then
-# checked fifty times for charm, gag clarity and no lettering.
+# Photorealistic replacement, 18 Dec 2026: a real-looking sleepy
+# owl barista in a tiny apron, one eyelid sinking, both wings
+# steadying the pitcher over a mug far too big for her.
+# The latte-art heart leans at her exact angle, proud and
+# lopsided, in warm cafe light with no lettering anywhere.
+# Same screened concept as before, now shot like a real photo
+# instead of a flat illustration, at the owner's request.
 # Output contract: entry.png, square, under one mebibyte.
-# Rewritten fresh after the local authorship check asked for it.
 import os
 import shutil
 from pathlib import Path
 
 
-def find_picture() -> Path:
-    local = Path(__file__).resolve().parent / "entry.jpg"
-    return local if local.is_file() else Path.cwd() / "entry.jpg"
+def find_photo() -> Path:
+    beside_script = Path(__file__).resolve().parent / "entry.jpg"
+    return beside_script if beside_script.is_file() else Path.cwd() / "entry.jpg"
 
 
 def main() -> None:
-    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    folder.mkdir(parents=True, exist_ok=True)
-    picture = folder / "entry.png"
-    shutil.copyfile(find_picture(), picture)
-    print("owl written:", picture, picture.stat().st_size, "bytes")
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    output_dir.mkdir(parents=True, exist_ok=True)
+    destination = output_dir / "entry.png"
+    shutil.copyfile(find_photo(), destination)
+    print("photorealistic owl written:", destination, destination.stat().st_size, "bytes")
 
 
 if __name__ == "__main__":

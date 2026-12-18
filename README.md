@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/elisa-imoet/sleepy-owl-crooked-heart/rank.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 [![reward](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/elisa-imoet/sleepy-owl-crooked-heart/reward.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 
-Dawn light, one sinking eyelid, both wings on the pitcher: the little barista is proud of a heart that leans exactly as she does.
+Photorealistic edition: warm cafe light, one sinking eyelid, both wings on the pitcher — the little owl barista is proud of a latte-art heart that leans exactly as she does.
 
 ## Run it
 
