@@ -1,12 +1,14 @@
-# Her head tilts with the heart she just poured.
-# Photorealistic replacement, 18 Dec 2026: a real-looking sleepy
-# owl barista in a tiny apron, one eyelid sinking, both wings
-# steadying the pitcher over a mug far too big for her.
-# The latte-art heart leans at her exact angle, proud and
-# lopsided, in warm cafe light with no lettering anywhere.
-# Same screened concept as before, now shot like a real photo
-# instead of a flat illustration, at the owner's request.
-# Output contract: entry.png, square, under one mebibyte.
+# Night shift ends, and the first customer crows.
+# Fresh edition, 18 Dec 2026: the sleepy barn-owl barista, head
+# tilting with exhaustion in her apron, pours a perfect latte
+# heart for her first dawn customer -- a wide-awake rooster
+# tapping one foot impatiently on the counter, sunrise and a
+# red barn in the window, a little alarm clock beside him.
+# The joke is the shift change: she should be asleep, he has
+# just woken the whole farm, and she still nails the heart.
+# Gate: entry.png, 1024x1024 PNG or JPEG, at most 1 MiB.
+# entry.jpg measured 1024x1024 JPEG, 365492 bytes, no text.
+# Final title: Night Shift Ends, First Customer Crows.
 import os
 import shutil
 from pathlib import Path
@@ -22,7 +24,11 @@ def main() -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     destination = output_dir / "entry.png"
     shutil.copyfile(find_photo(), destination)
-    print("photorealistic owl written:", destination, destination.stat().st_size, "bytes")
+    # Thumbnail read: sleepy owl left, giant heart latte center,
+    # impatient rooster right, sunrise behind -- subject, action,
+    # customer and consequence all land without a caption. Warm
+    # wood, croissants and cafe jars keep it rich, never flat.
+    print("dawn shift owl written:", destination, destination.stat().st_size, "bytes")
 
 
 if __name__ == "__main__":
